@@ -44,12 +44,13 @@ The version numbers belong to two different skill IDs, not synchronized builds o
 
 ## Related skills
 
-Twenty-seven related skill packages are available as independent siblings under [`skills/`](skills/).
+Twenty-eight related skill packages are available as independent siblings under [`skills/`](skills/).
 
 | Icon SVG | Skill | Role | Raw SKILL.md |
 | --- | --- | --- | --- |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-reopen-the-problem/mmss-reopen-the-problem-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-reopen-the-problem`](docs/skills/mmss-reopen-the-problem/README.md) | Reframes familiar problems by separating intent and constraints from inherited forms. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-reopen-the-problem/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-skill-router/mmss-skill-router-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-skill-router`](docs/skills/mmss-skill-router/README.md) | Routes MMSS-specific work to suitable skills. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-skill-router/SKILL.md)<br> |
+| &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-safe-external-task-generator/mmss-safe-external-task-generator-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-safe-external-task-generator`](docs/skills/mmss-safe-external-task-generator/README.md) | Drafts source-limited task handoffs for agents with broader or different context, preserving user intent and marking implementation assumptions for recipient verification. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-safe-external-task-generator/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-integrated-kernel/mmss-integrated-kernel-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-integrated-kernel`](docs/skills/mmss-integrated-kernel/README.md) | Combines MMSS architecture, session compaction, and evidence-aware research mechanisms. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-integrated-kernel/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-domain-specialist-synthesizer/mmss-domain-specialist-synthesizer-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-domain-specialist-synthesizer`](docs/skills/mmss-domain-specialist-synthesizer/README.md) | Builds self-contained MMSS-compatible domain specialist skills. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-domain-specialist-synthesizer/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-schema-guided-agent-bridge/mmss-schema-guided-agent-bridge-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-schema-guided-agent-bridge`](docs/skills/mmss-schema-guided-agent-bridge/README.md) | Connects schemas, routing, and agent architectures. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-schema-guided-agent-bridge/SKILL.md)<br> |
@@ -124,7 +125,7 @@ The local validator checks repository packaging, skill frontmatter, JSON fixture
 | --- | --- |
 | `skills/mmss-principle-synthesis/` | Composite v0.3.0 package: `SKILL.md`, `ALL_REFERENCES.md`, and `DISPATCH.md` |
 | `skills/mmss-principle-synthesis-monolithic/SKILL.md` | Monolithic v0.1.5 edition |
-| `skills/<skill-name>/SKILL.md` and `docs/skills/<skill-name>/README.md` | Twenty-seven standalone related skill packages |
+| `skills/<skill-name>/SKILL.md` and `docs/skills/<skill-name>/README.md` | Twenty-eight standalone related skill packages |
 | `examples/` | Synthetic prompts and expected properties |
 | `docs/` | Design principles, evaluation scope, and individual skill READMEs |
 | `docs/skills/<skill-name>/` | Individual README and matching SVG icon for each related skill |

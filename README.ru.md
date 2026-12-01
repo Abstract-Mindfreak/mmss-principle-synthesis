@@ -44,12 +44,13 @@ MMSS Principle Synthesis — это Agent Skill: файл инструкций �
 
 ## Связанные скиллы
 
-Двадцать семь связанных пакетов доступны как самостоятельные каталоги в [`skills/`](skills/).
+Двадцать восемь связанных пакетов доступны как самостоятельные каталоги в [`skills/`](skills/).
 
 | Иконка SVG | Скилл | Назначение | Raw SKILL.md |
 | --- | --- | --- | --- |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-reopen-the-problem/mmss-reopen-the-problem-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-reopen-the-problem`](docs/skills/mmss-reopen-the-problem/README.md) | Переформулирует задачу, отделяя намерение и ограничения от привычной формы. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-reopen-the-problem/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-skill-router/mmss-skill-router-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-skill-router`](docs/skills/mmss-skill-router/README.md) | Направляет задачи MMSS к подходящим скиллам. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-skill-router/SKILL.md)<br> |
+| &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-safe-external-task-generator/mmss-safe-external-task-generator-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-safe-external-task-generator`](docs/skills/mmss-safe-external-task-generator/README.md) | Готовит source-limited задания для агентов с более полным или иным контекстом, сохраняя намерение пользователя и помечая технические предположения для проверки получателем. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-safe-external-task-generator/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-integrated-kernel/mmss-integrated-kernel-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-integrated-kernel`](docs/skills/mmss-integrated-kernel/README.md) | Объединяет механизмы архитектуры MMSS, сжатия сессий и доказательного исследования. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-integrated-kernel/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-domain-specialist-synthesizer/mmss-domain-specialist-synthesizer-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-domain-specialist-synthesizer`](docs/skills/mmss-domain-specialist-synthesizer/README.md) | Создаёт самостоятельные предметные скиллы, совместимые с MMSS. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-domain-specialist-synthesizer/SKILL.md)<br> |
 | &nbsp;&nbsp;&nbsp;<img src="docs/skills/mmss-schema-guided-agent-bridge/mmss-schema-guided-agent-bridge-icon.svg" width="64" height="64" alt="">&nbsp;&nbsp;&nbsp; | [`mmss-schema-guided-agent-bridge`](docs/skills/mmss-schema-guided-agent-bridge/README.md) | Связывает схемы, маршрутизацию и архитектуры агентов. | <br>[Raw](https://raw.githubusercontent.com/Abstract-Mindfreak/mmss-principle-synthesis/main/skills/mmss-schema-guided-agent-bridge/SKILL.md)<br> |
@@ -124,7 +125,7 @@ npx skills add . --list
 | --- | --- |
 | `skills/mmss-principle-synthesis/` | Составной пакет v0.3.0: `SKILL.md`, `ALL_REFERENCES.md` и `DISPATCH.md` |
 | `skills/mmss-principle-synthesis-monolithic/SKILL.md` | Монолитная редакция v0.1.5 |
-| `skills/<skill-name>/SKILL.md` и `docs/skills/<skill-name>/README.md` | Двадцать семь самостоятельных связанных скиллов |
+| `skills/<skill-name>/SKILL.md` и `docs/skills/<skill-name>/README.md` | Двадцать восемь самостоятельных связанных скиллов |
 | `examples/` | Синтетические запросы и ожидаемые свойства |
 | `docs/` | Принципы проектирования, границы оценки и индивидуальные README скиллов |
 | `docs/skills/<skill-name>/` | Индивидуальные README и соответствующая SVG-иконка каждого связанного скилла |
