@@ -1,6 +1,8 @@
-# Claude skill ZIP packages
+# Claude skill packages
 
-Upload the ZIP for each skill you want through **Customize → Skills → Create skill → Upload a skill**. Each archive contains the skill folder at its root and all files in that skill's `skills/` directory. A repository or raw-file URL does not install a skill by itself. You do not need to enable every installed skill at once.
+Install all 30 skills as one plugin by uploading its ZIP through **Plugins → Add → Upload plugin** (older interface: **Customize → Plugins**). Every skill remains a separate component. The individual ZIPs below are for installing selected skills through **Customize → Skills → Create skill → Upload a skill**. You do not need to enable every installed skill at once.
+
+**[One plugin with all 30 skills](mmss-skill-suite-0.1.0.zip)**
 
 | Skill | Version | Upload archive |
 | --- | --- | --- |

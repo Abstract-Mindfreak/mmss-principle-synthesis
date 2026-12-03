@@ -1,0 +1,11 @@
+{
+  "name": "mmss-skill-suite",
+  "displayName": "MMSS Skill Suite",
+  "version": "0.1.0",
+  "description": "The repository's 30 skills, bundled as separate Claude plugin skills.",
+  "author": {
+    "name": "Andrey Mundrievskiy",
+    "url": "https://github.com/Abstract-Mindfreak"
+  },
+  "license": "MIT"
+}

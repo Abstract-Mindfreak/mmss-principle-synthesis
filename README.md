@@ -99,9 +99,15 @@ npx skills add . --list
 
 The skill provides instructions only. Agent behavior, tools, persistence, and compatibility depend on the host agent.
 
+### Install all skills in Codex
+
+Codex supports plugins that bundle skills as separate components. The [MMSS Skill Suite plugin](downloads/codex/README.md) contains all 30 repository skills, including their companion references. This repository includes a local plugin marketplace at `.agents/plugins/marketplace.json`; open the repository in Codex desktop, restart ChatGPT, then install **MMSS Skill Suite** from the local source in the Plugins directory. Its [source package](plugins/codex/mmss-skill-suite) and [portable ZIP](downloads/codex/mmss-skill-suite-0.1.0.zip) are available for inspection. The plugin is skills-only: it does not connect to Yandex Metrica or other external services.
+
 ### Install in Claude
 
 Download the skill ZIPs and upload them in Claude under **Customize → Skills → Create skill → Upload a skill**. Enable both skills for the UX demonstration: the UX skill refers to the primary skill's contracts.
+
+For a single upload that adds all 30 skills as separate plugin components, use the [MMSS Skill Suite Claude plugin ZIP](downloads/claude/mmss-skill-suite-0.1.0.zip). Its [plugin source](plugins/claude/mmss-skill-suite) remains available for review and rebuilding. The plugin keeps each skill independent; names and descriptions are available to Claude for matching, while full instructions load when used.
 
 | Skill | Version | Claude upload ZIP |
 | --- | --- | --- |
