@@ -99,6 +99,19 @@ npx skills add . --list
 
 The skill provides instructions only. Agent behavior, tools, persistence, and compatibility depend on the host agent.
 
+### Install in Claude
+
+Download the skill ZIPs and upload them in Claude under **Customize → Skills → Create skill → Upload a skill**. Enable both skills for the UX demonstration: the UX skill refers to the primary skill's contracts.
+
+| Skill | Version | Claude upload ZIP |
+| --- | --- | --- |
+| `mmss-principle-synthesis` | 0.3.0 | [Download ZIP](downloads/claude/mmss-principle-synthesis-0.3.0.zip) |
+| `mmss-adaptive-ux-laws-application` | 0.1.0 | [Download ZIP](downloads/claude/mmss-adaptive-ux-laws-application-0.1.0.zip) |
+
+Download packages for all 30 repository skills: [English index](downloads/claude/README.md) · [Русский индекс](downloads/claude/README.ru.md).
+
+Each ZIP contains the skill folder at its root and all files from that skill's directory. Claude requires a ZIP upload; a GitHub repository or raw-file URL is not itself an installation. The archive layout and contents are checked locally; an upload to a Claude account has not been tested here. Rebuild the archives and indexes after changing skill files with `python scripts/package_claude_skills.py`.
+
 ## Usage examples
 
 Ask an agent to design a module from requirements, audit an existing architecture, or synthesize a system from supplied sources. Small illustrative prompts and expected properties are in [examples](examples/README.md). They are not evaluation results.

@@ -172,8 +172,7 @@ The calling agent is responsible for:
 
 ## 8. Installation Notes
 
-- Place this file at  
-  `/home/workdir/.grok/skills/action-sufficient-latent-compression/SKILL.md`
+- Use the user-specified destination, otherwise the host-configured skills directory. If neither is available, ask the user. Never assume a fixed filesystem path.
 - No additional runtime, model weights or external services are required by the skill definition itself.
 - Actual encoder/adapter weights (if used in Mode B) are external artefacts and must be supplied or trained by the host environment.
 - The skill is ready for registration once the front-matter validates and the directory is present.
