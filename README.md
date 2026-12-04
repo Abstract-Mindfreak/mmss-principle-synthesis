@@ -103,6 +103,10 @@ The skill provides instructions only. Agent behavior, tools, persistence, and co
 
 Codex supports plugins that bundle skills as separate components. The [MMSS Skill Suite plugin](downloads/codex/README.md) contains all 30 repository skills, including their companion references. This repository includes a local plugin marketplace at `.agents/plugins/marketplace.json`; open the repository in Codex desktop, restart ChatGPT, then install **MMSS Skill Suite** from the local source in the Plugins directory. Its [source package](plugins/codex/mmss-skill-suite) and [portable ZIP](downloads/codex/mmss-skill-suite-0.1.0.zip) are available for inspection. The plugin is skills-only: it does not connect to Yandex Metrica or other external services.
 
+### Install in Hermes Agent
+
+Install the portable [MMSS Skill Suite Hermes plugin](plugins/hermes/mmss-skill-suite) from its repository subdirectory with `hermes plugins install Abstract-Mindfreak/mmss-principle-synthesis/plugins/hermes/mmss-skill-suite`, then enable it with `hermes plugins enable mmss-skill-suite`. A [ZIP archive](downloads/hermes/mmss-skill-suite-0.1.0.zip) is also provided. Hermes exposes plugin skills under names such as `mmss-skill-suite:mmss-principle-synthesis`; request the skill you want explicitly. The package preserves companion files and provides skills only, with no MCP server, executable code, or external-service connection. See the [Hermes installation notes](downloads/hermes/README.md).
+
 ### Install in Claude
 
 Download the skill ZIPs and upload them in Claude under **Customize → Skills → Create skill → Upload a skill**. Enable both skills for the UX demonstration: the UX skill refers to the primary skill's contracts.

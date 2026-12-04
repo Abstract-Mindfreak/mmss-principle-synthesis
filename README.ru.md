@@ -103,6 +103,10 @@ npx skills add . --list
 
 Codex поддерживает плагины с отдельными компонентами-скиллами. [Плагин MMSS Skill Suite](downloads/codex/README.ru.md) включает все 30 навыков репозитория и сопутствующие справочные файлы. В репозитории есть локальный каталог плагинов `.agents/plugins/marketplace.json`: откройте репозиторий в настольном Codex, перезапустите ChatGPT и установите **MMSS Skill Suite** из локального источника в каталоге Plugins. [Исходники плагина](plugins/codex/mmss-skill-suite) и [переносимый ZIP](downloads/codex/mmss-skill-suite-0.1.0.zip) доступны для проверки. Плагин содержит только скиллы: он не подключается к Яндекс Метрике или другим внешним сервисам.
 
+### Установка в Hermes Agent
+
+Установите portable-плагин [MMSS Skill Suite для Hermes](plugins/hermes/mmss-skill-suite) из подкаталога репозитория командой `hermes plugins install Abstract-Mindfreak/mmss-principle-synthesis/plugins/hermes/mmss-skill-suite`, затем включите его командой `hermes plugins enable mmss-skill-suite`. Также доступен [ZIP-архив](downloads/hermes/mmss-skill-suite-0.1.0.zip). В Hermes скиллы плагина имеют имена вида `mmss-skill-suite:mmss-principle-synthesis`; укажите нужный скилл явно. Пакет сохраняет сопутствующие файлы и содержит только скиллы — без MCP-сервера, исполняемого кода и внешних подключений. Подробнее — [инструкция по установке](downloads/hermes/README.md).
+
 ### Установка в Claude
 
 Скачайте ZIP-файлы и загрузите их в Claude через **Customize → Skills → Create skill → Upload a skill**. Для UX-демонстрации включите оба скилла: UX-скилл опирается на контракты основного скилла.

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mmss-skill-suite",
+  "version": "0.1.0",
+  "description": "The repository's 30 MMSS and companion skills for Hermes Agent.",
+  "author": {
+    "name": "Andrey Mundrievskiy",
+    "url": "https://github.com/Abstract-Mindfreak"
+  },
+  "homepage": "https://github.com/Abstract-Mindfreak/mmss-principle-synthesis",
+  "license": "MIT"
+}
