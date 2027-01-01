@@ -9,7 +9,7 @@ description: >
   and significant runtime savings while keeping the main agent frozen. Use when an agent
   must handle multi-step tool use without context explosion, or when continuous latent
   representations are preferred over discrete text summaries. Triggers include latent
-  compression, action-preserving tokens, Coca-Cola-style observation bottleneck,
+  compression, action-preserving tokens, observation bottleneck,
   continuous latent tokens for agents, tool observation compression.
 metadata:
   version: "0.1.0"
@@ -17,10 +17,9 @@ metadata:
   parents:
     - mmss-principle-synthesis
     - data-to-skill
-    - jepa-platonic-mmss-meta-unifier
+    - mmss-jepa-platonic-meta-unifier
     - mmss-skill-boundary-combinator
     - mmss-adaptive-sp-combinator
-    - mmss-jepa-compaction-monolithic
   default_output: latent_tokens_or_contract
   default_language: user_language
   boundary_identity: mandatory
@@ -166,9 +165,9 @@ The calling agent is responsible for:
 
 - Inherits provenance, epistemic distinction and minimum-sufficiency rules from **mmss-principle-synthesis**.
 - Uses selective principle extraction and robust-kernel isolation from **data-to-skill**.
-- Treats continuous latent tokens as a deformation-stable representation under the **jepa-platonic-mmss-meta-unifier** kernel.
+- Treats continuous latent tokens as a deformation-stable representation under the **mmss-jepa-platonic-meta-unifier** kernel.
 - Can be combined with other skills via **mmss-skill-boundary-combinator** / **mmss-adaptive-sp-combinator**.
-- Compatible with long-session compaction via **mmss-jepa-compaction-monolithic** (latent tokens may themselves become the compacted state).
+- Can integrate with a long-session compaction workflow when that workflow preserves the representation's value, convention, and context.
 
 ## 8. Installation Notes
 

@@ -3,7 +3,7 @@
 <p align="center"><img src="adaptive-ux-orchestrator-icon.svg" width="128" height="128" alt="Adaptive Ux Orchestrator"></p>
 
 
-Тонкий оркестратор двух UX-скиллов: mmss-adaptive-ux-laws-application (каталог Laws of UX + гибриды, поиск недостатков) и adaptive-ux-correction-invariant (жёсткие операционные инварианты внимания/плотности/режимов/потока/безопасных мутаций). Координирует последовательность, разрешает конфликты (инварианты имеют приоритет на жёстких ограничениях), поддерживает несколько режимов работы. Не дублирует логику детей; ссылается на них и на общих предков.
+Coordinates two complementary UX skills: mmss-adaptive-ux-laws-application for Laws of UX, hybrids, and issue discovery; and adaptive-ux-correction-invariant for operational constraints on attention, density, interface modes, flow, and safe mutations. Selects their sequence, resolves conflicts in favor of hard invariants, and supports multiple working modes without duplicating either skill's logic.
 
 ## Skill file
 

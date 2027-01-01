@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "mmss-skill-suite",
   "version": "0.1.0",
-  "description": "The repository's 30 skills, bundled as separate skills for Codex.",
+  "description": "30 independent skills for MMSS and a range of project workflows in Codex.",
   "author": {
     "name": "Andrey Mundrievskiy",
     "url": "https://github.com/Abstract-Mindfreak"
@@ -13,14 +13,14 @@
     "com.openai": {
       "interface": {
         "displayName": "MMSS Skill Suite",
-        "shortDescription": "MMSS skills for Codex (30)",
-        "longDescription": "A skills-only plugin with all 30 repository skills as separate components. Each skill keeps its own instructions and companion references. The plugin does not provide external service connections or tools.",
+        "shortDescription": "30 MMSS & workflow skills",
+        "longDescription": "A library of 30 independent skills for MMSS architecture and related research, UX, design, analysis, compression, and creation workflows. Codex loads relevant skill instructions on demand, and you can name a skill directly. Each skill keeps its own contract and companion references. This skills-only plugin adds no tools or external service connections.",
         "developerName": "Andrey Mundrievskiy",
         "category": "Developer Tools",
         "capabilities": [],
         "defaultPrompt": "Use the most relevant skill or smallest useful combination for my task.",
-        "logo": "assets/mmss-icon.svg",
-        "composerIcon": "assets/mmss-icon.svg"
+        "logo": "assets/mmss-principle-synthesis-monolithic-icon.svg",
+        "composerIcon": "assets/mmss-principle-synthesis-monolithic-icon.svg"
       }
     }
   }

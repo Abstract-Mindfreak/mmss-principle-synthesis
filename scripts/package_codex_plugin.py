@@ -24,7 +24,7 @@ def plugin_manifest() -> dict:
         "$schema": SCHEMA,
         "name": PLUGIN_NAME,
         "version": PLUGIN_VERSION,
-        "description": "The repository's 30 skills, bundled as separate skills for Codex.",
+        "description": "30 independent skills for MMSS and a range of project workflows in Codex.",
         "author": {
             "name": "Andrey Mundrievskiy",
             "url": "https://github.com/Abstract-Mindfreak",
@@ -35,18 +35,20 @@ def plugin_manifest() -> dict:
             "com.openai": {
                 "interface": {
                     "displayName": "MMSS Skill Suite",
-                    "shortDescription": "MMSS skills for Codex (30)",
+                    "shortDescription": "30 MMSS & workflow skills",
                     "longDescription": (
-                        "A skills-only plugin with all 30 repository skills as separate components. "
-                        "Each skill keeps its own instructions and companion references. The plugin "
-                        "does not provide external service connections or tools."
+                        "A library of 30 independent skills for MMSS architecture and related research, "
+                        "UX, design, analysis, compression, and creation workflows. Codex loads relevant "
+                        "skill instructions on demand, and you can name a skill directly. Each skill "
+                        "keeps its own contract and companion references. This skills-only plugin adds "
+                        "no tools or external service connections."
                     ),
                     "developerName": "Andrey Mundrievskiy",
                     "category": "Developer Tools",
                     "capabilities": [],
                     "defaultPrompt": "Use the most relevant skill or smallest useful combination for my task.",
-                    "logo": "assets/mmss-icon.svg",
-                    "composerIcon": "assets/mmss-icon.svg",
+                    "logo": "assets/mmss-principle-synthesis-monolithic-icon.svg",
+                    "composerIcon": "assets/mmss-principle-synthesis-monolithic-icon.svg",
                 }
             }
         },
@@ -78,7 +80,9 @@ def expected_files() -> dict[str, bytes]:
         "plugin.json": (json.dumps(plugin_manifest(), ensure_ascii=False, indent=2) + "\n").encode("utf-8"),
         "LICENSE": (ROOT / "LICENSE").read_bytes(),
         "README.md": (ROOT / "downloads" / "codex" / "README.md").read_bytes(),
-        "assets/mmss-icon.svg": (ROOT / "docs" / "assets" / "mmss-icon.svg").read_bytes(),
+        "assets/mmss-principle-synthesis-monolithic-icon.svg": (
+            ROOT / "docs" / "skills" / "mmss-principle-synthesis-monolithic" / "mmss-principle-synthesis-monolithic-icon-static.svg"
+        ).read_bytes(),
     }
     for skill in skill_dirs():
         for source in sorted(skill.rglob("*")):
@@ -140,8 +144,12 @@ def validate_files(files: dict[str, bytes]) -> list[str]:
 
     if len(skills) != 30:
         errors.append(f"Expected 30 skills, found {len(skills)}.")
-    if "assets/mmss-icon.svg" not in files:
+    if "assets/mmss-principle-synthesis-monolithic-icon.svg" not in files:
         errors.append("Referenced plugin icon is missing.")
+    else:
+        icon = files["assets/mmss-principle-synthesis-monolithic-icon.svg"].decode("utf-8", errors="replace")
+        if 'viewBox="0 0 64 64"' not in icon or 'width="64"' not in icon or 'height="64"' not in icon:
+            errors.append("Codex plugin icon must declare square 64x64 dimensions and viewBox.")
     return errors
 
 
