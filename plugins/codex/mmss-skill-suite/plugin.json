@@ -19,8 +19,8 @@
         "category": "Developer Tools",
         "capabilities": [],
         "defaultPrompt": "Use the most relevant skill or smallest useful combination for my task.",
-        "logo": "assets/mmss-principle-synthesis-monolithic-icon.svg",
-        "composerIcon": "assets/mmss-principle-synthesis-monolithic-icon.svg"
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/composer-icon.svg"
       }
     }
   }

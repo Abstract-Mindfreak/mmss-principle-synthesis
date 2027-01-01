@@ -47,11 +47,26 @@ def plugin_manifest() -> dict:
                     "category": "Developer Tools",
                     "capabilities": [],
                     "defaultPrompt": "Use the most relevant skill or smallest useful combination for my task.",
-                    "logo": "assets/mmss-principle-synthesis-monolithic-icon.svg",
-                    "composerIcon": "assets/mmss-principle-synthesis-monolithic-icon.svg",
+                    "logo": "./assets/logo.png",
+                    "composerIcon": "./assets/composer-icon.svg",
                 }
             }
         },
+    }
+
+
+def compatibility_manifest() -> dict:
+    manifest = plugin_manifest()
+    interface = manifest["extensions"]["com.openai"]["interface"]
+    return {
+        "name": PLUGIN_NAME,
+        "version": PLUGIN_VERSION,
+        "description": manifest["description"],
+        "author": manifest["author"],
+        "homepage": manifest["homepage"],
+        "license": manifest["license"],
+        "skills": "./skills/",
+        "interface": interface,
     }
 
 
@@ -78,10 +93,16 @@ def plugin_skill_content(content: bytes) -> bytes:
 def expected_files() -> dict[str, bytes]:
     files: dict[str, bytes] = {
         "plugin.json": (json.dumps(plugin_manifest(), ensure_ascii=False, indent=2) + "\n").encode("utf-8"),
+        ".codex-plugin/plugin.json": (
+            json.dumps(compatibility_manifest(), ensure_ascii=False, indent=2) + "\n"
+        ).encode("utf-8"),
         "LICENSE": (ROOT / "LICENSE").read_bytes(),
         "README.md": (ROOT / "downloads" / "codex" / "README.md").read_bytes(),
-        "assets/mmss-principle-synthesis-monolithic-icon.svg": (
+        "assets/composer-icon.svg": (
             ROOT / "docs" / "skills" / "mmss-principle-synthesis-monolithic" / "mmss-principle-synthesis-monolithic-icon-static.svg"
+        ).read_bytes(),
+        "assets/logo.png": (
+            ROOT / "docs" / "skills" / "mmss-principle-synthesis-monolithic" / "mmss-principle-synthesis-monolithic-icon-static.png"
         ).read_bytes(),
     }
     for skill in skill_dirs():
@@ -144,12 +165,14 @@ def validate_files(files: dict[str, bytes]) -> list[str]:
 
     if len(skills) != 30:
         errors.append(f"Expected 30 skills, found {len(skills)}.")
-    if "assets/mmss-principle-synthesis-monolithic-icon.svg" not in files:
+    if "assets/composer-icon.svg" not in files:
         errors.append("Referenced plugin icon is missing.")
     else:
-        icon = files["assets/mmss-principle-synthesis-monolithic-icon.svg"].decode("utf-8", errors="replace")
+        icon = files["assets/composer-icon.svg"].decode("utf-8", errors="replace")
         if 'viewBox="0 0 64 64"' not in icon or 'width="64"' not in icon or 'height="64"' not in icon:
             errors.append("Codex plugin icon must declare square 64x64 dimensions and viewBox.")
+    if "assets/logo.png" not in files or not files["assets/logo.png"].startswith(b"\x89PNG\r\n\x1a\n"):
+        errors.append("Referenced plugin logo is missing or is not a PNG image.")
     return errors
 
 

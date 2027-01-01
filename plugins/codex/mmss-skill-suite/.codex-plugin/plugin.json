@@ -1,0 +1,23 @@
+{
+  "name": "mmss-skill-suite",
+  "version": "0.1.0",
+  "description": "30 independent skills for MMSS and a range of project workflows in Codex.",
+  "author": {
+    "name": "Andrey Mundrievskiy",
+    "url": "https://github.com/Abstract-Mindfreak"
+  },
+  "homepage": "https://github.com/Abstract-Mindfreak/mmss-principle-synthesis",
+  "license": "MIT",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "MMSS Skill Suite",
+    "shortDescription": "30 MMSS & workflow skills",
+    "longDescription": "A library of 30 independent skills for MMSS architecture and related research, UX, design, analysis, compression, and creation workflows. Codex loads relevant skill instructions on demand, and you can name a skill directly. Each skill keeps its own contract and companion references. This skills-only plugin adds no tools or external service connections.",
+    "developerName": "Andrey Mundrievskiy",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "defaultPrompt": "Use the most relevant skill or smallest useful combination for my task.",
+    "logo": "./assets/logo.png",
+    "composerIcon": "./assets/composer-icon.svg"
+  }
+}
